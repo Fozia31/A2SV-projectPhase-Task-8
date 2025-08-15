@@ -111,6 +111,8 @@ const SignupForm = () => {
           {errors.confirmPassword && <p className="text-red-500 text-xs">{errors.confirmPassword.message}</p>}
         </div>
 
+        <input type="hidden" {...register("role")} value="user" />
+
         <button className="mt-6 cursor-pointer bg-indigo-900 text-white w-77 h-9  rounded-full ml-0" type='submit'>Continue</button>
       </form>
 

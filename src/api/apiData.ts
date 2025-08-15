@@ -33,25 +33,6 @@ interface SingleJobResponse {
 }
 
 
-// export const jobApi = createApi({
-//     reducerPath: "jobs" , 
-//     baseQuery: fetchBaseQuery({baseUrl: "https://akil-backend.onrender.com"}),
-//     endpoints: (builder) => ({
-//         getAllJobs: builder.query<JobResponse,void> ({
-//         query: () => '/opportunities/search',
-
-//        }),
-       
-//        getJobById: builder.query<SingleJobResponse , string> ({
-//         query: (id) =>`/opportunities/${id}`
-//        })
-//     }),
-// });
-
-// export const { useGetAllJobsQuery , useGetJobByIdQuery} = jobApi
-
-
-
 export const apiData = createApi({
     reducerPath: "authApi",
     baseQuery: fetchBaseQuery({
@@ -92,10 +73,5 @@ export const apiData = createApi({
 })
 
 export const {useSignupMutation , useLoginMutation ,useVerifyEmailMutation , useGetAllJobsQuery , useGetJobByIdQuery} = apiData
-
-
-
-
-
 
 
